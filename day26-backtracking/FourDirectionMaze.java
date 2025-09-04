@@ -19,12 +19,12 @@ public class FourDirectionMaze {
         //go up
         print(sr-1,sc,er,ec,s+"U",isVisited);
 
-        //backtracking
+        //backtracking 
         isVisited[sr][sc]=false;
 
     }
     public static void main(String args[]){
-        int rows=2;
+        int rows=3;
         int cols=3;
         boolean[][] isVisited=new boolean[rows][cols];  //by default false
         print(0,0,rows-1,cols-1,"",isVisited);
