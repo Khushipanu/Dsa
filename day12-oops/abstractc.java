@@ -16,7 +16,7 @@ public class abstractc {
 }
 
 //main class
-//objects of abstract classea cannot be made
+//objects of abstract classes cannot be made
  abstract class Animal{
     String color;
     Animal(){
